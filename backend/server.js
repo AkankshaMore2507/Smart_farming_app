@@ -6,7 +6,7 @@ const dotenv = require('dotenv');
 
 // Load environment variables
 dotenv.config();
-
+// Import
 // Import routes
 const diseaseRoutes = require('./routes/disease');
 const fertilizerRoutes = require('./routes/fertilizer');
